@@ -29,7 +29,7 @@ from intent import create_classifier
 from tools  import create_executor
 
 # ── Config — edit these ───────────────────────────────────────────────────────
-GROQ_API_KEY  = os.getenv("GROQ_API_KEY", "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")
+GROQ_API_KEY  = os.getenv("GROQ_API_KEY", "")
 OLLAMA_MODEL  = "mistral:latest"
 OUTPUT_DIR    = "output"
 # ─────────────────────────────────────────────────────────────────────────────

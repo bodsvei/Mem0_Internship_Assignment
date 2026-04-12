@@ -1,0 +1,20 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Output directories and local binaries
+.ffmpeg_bin/
+output/
+test_predict.py
+test_pydub.py
+
+# Env
+.env
+.venv
+venv/
+
+# IDE files
+.vscode/
+.idea/
+.DS_Store
