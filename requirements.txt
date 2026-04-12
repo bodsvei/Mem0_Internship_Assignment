@@ -1,0 +1,8 @@
+gradio>=4.29.0
+groq
+openai-whisper
+sounddevice
+numpy
+pydub
+static-ffmpeg
+requests
